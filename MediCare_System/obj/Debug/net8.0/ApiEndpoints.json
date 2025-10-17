@@ -1,0 +1,164 @@
+[
+  {
+    "ContainingType": "MediCare_System.Controllers.AppointmentController",
+    "Method": "AddNewAppoint",
+    "RelativePath": "api/Appointment/AddNewAppoint",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Dto",
+        "Type": "MediCare_System.Models.DTO_s.Appointment_DTO_Get",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.AppointmentController",
+    "Method": "CalculateNUmberOfAppointPerDoctor",
+    "RelativePath": "api/Appointment/CalculateNUmberOfAppointPerDoctor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.AppointmentController",
+    "Method": "GetAllDepsWitThiesCompletedAppointments",
+    "RelativePath": "api/Appointment/GetAllDepsWitThiesCompletedAppointments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.AppointmentController",
+    "Method": "GetMonthleyRevnueGoupByMonthAndYear",
+    "RelativePath": "api/Appointment/GetMonthleyRevnueGoupByMonthAndYear",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.DepartmentController",
+    "Method": "DeleteDepIfThereIsNoDocs",
+    "RelativePath": "api/Department/DeleteDepIfThereIsNoDocs/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.DepartmentController",
+    "Method": "RetreivedoctorCountAndAverageExperience",
+    "RelativePath": "api/Department/RetreivedoctorCountAndAverageExperience",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.DoctorController",
+    "Method": "GetDoctorsWithAppoitmentLoading",
+    "RelativePath": "api/Doctor/GetDoctorsWithAppoitmentLoading",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.DoctorController",
+    "Method": "GetTop3RevnueMakersDoctors",
+    "RelativePath": "api/Doctor/GetTop3RevnueMakersDoctors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.DoctorController",
+    "Method": "GroupDoctorByDepartmentAndCalculateAverageRevenue",
+    "RelativePath": "api/Doctor/GroupDoctorByDepartmentAndCalculateAverageRevenue",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.InvoiceController",
+    "Method": "AverageAndTotalAmount",
+    "RelativePath": "api/Invoice/AverageAndTotalAmount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.InvoiceController",
+    "Method": "GetInvoicetTotal",
+    "RelativePath": "api/Invoice/GetInvoicetTotal",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.InvoiceController",
+    "Method": "getInvoiceWithPatientNames",
+    "RelativePath": "api/Invoice/getInvoiceWithPatientNames",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.PatientController",
+    "Method": "AgeGroupsQuestion",
+    "RelativePath": "api/Patient/AgeGroupsQuestion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.PatientController",
+    "Method": "GetAllPaitnetsWithLoading",
+    "RelativePath": "api/Patient/GetAllPaitnetsWithLoading",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MediCare_System.Controllers.PatientController",
+    "Method": "GetAllPatientsWithOverAllAbovAmmount",
+    "RelativePath": "api/Patient/GetAllPatientsWithOverAllAbovAmmount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,534 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\implementation\\im_invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\implementation\\im_invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\interface\\iinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\interface\\iinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\implementation\\im_department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\implementation\\im_department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\dto\u0027s\\invoice_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\dto\u0027s\\invoice_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\interface\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\interface\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\dto\u0027s\\appointment_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\dto\u0027s\\appointment_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\implementation\\im_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\implementation\\im_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\interface\\iappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\interface\\iappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\implementation\\im_doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\implementation\\im_doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\implementation\\im_patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\implementation\\im_patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\interface\\idoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\interface\\idoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\interface\\ipatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\interface\\ipatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\dto\u0027s\\patinet_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\dto\u0027s\\patinet_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\models\\dto\u0027s\\doctor_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\models\\dto\u0027s\\doctor_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\repository\\im_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\repository\\im_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\migrations\\20251017125823_initialmig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\migrations\\20251017125823_initialmig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|c:\\users\\e.j.s\\source\\repos\\medicare_system\\medicare_system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3673FF78-2191-461C-9800-F76C802CF9DF}|MediCare_System\\MediCare_System.csproj|solutionrelative:medicare_system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Invoice_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\DTO\u0027s\\Invoice_DTO.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\DTO\u0027s\\Invoice_DTO.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\DTO\u0027s\\Invoice_DTO.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\DTO\u0027s\\Invoice_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:59:08.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Controllers\\InvoiceController.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "MediCare_System\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAACcAAAAAbGZmZmYGwDgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:52:36.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "MediCare_System\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAABcAAABg//////8nwCUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:40:38.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IInvoice.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IInvoice.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Interface\\IInvoice.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IInvoice.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Interface\\IInvoice.cs",
+              "ViewState": "AgIAAAIAAABAMzMzMzMLwAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:06:19.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Im_Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Appointment.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Implementation\\Im_Appointment.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Appointment.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Implementation\\Im_Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:05:48.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Im_Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Doctor.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Implementation\\Im_Doctor.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Doctor.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Implementation\\Im_Doctor.cs",
+              "ViewState": "AgIAAAsAAAAwZmZmZmY0wBEAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:03:43.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Im_Patient.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Patient.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Implementation\\Im_Patient.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Patient.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Implementation\\Im_Patient.cs",
+              "ViewState": "AgIAAB8AAACAZWZmZuYiwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:04:25.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Department.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:32:52.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Im_Department.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Department.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Implementation\\Im_Department.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Department.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Implementation\\Im_Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:05:05.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Im_Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Invoice.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Implementation\\Im_Invoice.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Implementation\\Im_Invoice.cs*",
+              "RelativeToolTip": "MediCare_System\\Repository\\Implementation\\Im_Invoice.cs*",
+              "ViewState": "AgIAABUAAABAzszMzMwUwCMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:06:35.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\Invoice.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Invoice.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:34:53.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAppointment.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IAppointment.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Interface\\IAppointment.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IAppointment.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Interface\\IAppointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:05:29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPatient.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IPatient.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Interface\\IPatient.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IPatient.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Interface\\IPatient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:04:11.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IDoctor.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IDoctor.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Interface\\IDoctor.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IDoctor.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Interface\\IDoctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:03:16.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Patient.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:28:43.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IDepartment.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Interface\\IDepartment.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Interface\\IDepartment.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Interface\\IDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:04:51.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "MediCare_System\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:04:43.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Appointment_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\DTO\u0027s\\Appointment_DTO.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\DTO\u0027s\\Appointment_DTO.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\DTO\u0027s\\Appointment_DTO.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\DTO\u0027s\\Appointment_DTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:26:57.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\Appointment.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Appointment.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAQAAAAgMzMzMzMrwBAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:30:46.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAADYAAABA38zMzAwowCoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:24:31.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Doctor_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\DTO\u0027s\\Doctor_DTO.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\DTO\u0027s\\Doctor_DTO.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\DTO\u0027s\\Doctor_DTO.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\DTO\u0027s\\Doctor_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:11:44.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\Doctor.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\Doctor.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:26:38.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "MediCare_System\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAADQAAADAZGZmZqYowDEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:28:08.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Patinet_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\DTO\u0027s\\Patinet_DTO.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Models\\DTO\u0027s\\Patinet_DTO.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Models\\DTO\u0027s\\Patinet_DTO.cs",
+              "RelativeToolTip": "MediCare_System\\Models\\DTO\u0027s\\Patinet_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:31:08.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "MediCare_System\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAACkAAACAZmZmZiYwwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:10:05.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\IRepository.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\IRepository.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\IRepository.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:59:02.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Program.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Program.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Program.cs",
+              "RelativeToolTip": "MediCare_System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:25:02.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Im_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Im_Repository.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Repository\\Im_Repository.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Repository\\Im_Repository.cs",
+              "RelativeToolTip": "MediCare_System\\Repository\\Im_Repository.cs",
+              "ViewState": "AgIAAB4AAACAl5mZmfkywCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:00:15.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20251017125823_InitialMig.cs",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Migrations\\20251017125823_InitialMig.cs",
+              "RelativeDocumentMoniker": "MediCare_System\\Migrations\\20251017125823_InitialMig.cs",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\Migrations\\20251017125823_InitialMig.cs",
+              "RelativeToolTip": "MediCare_System\\Migrations\\20251017125823_InitialMig.cs",
+              "ViewState": "AgIAABQAAABgMjMzMzMqwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:58:25.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\appsettings.json",
+              "RelativeDocumentMoniker": "MediCare_System\\appsettings.json",
+              "ToolTip": "C:\\Users\\E.J.S\\source\\repos\\MediCare_System\\MediCare_System\\appsettings.json",
+              "RelativeToolTip": "MediCare_System\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T12:25:36.021Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
